@@ -1,0 +1,10 @@
+Shaheen Air Combat — Game Code License
+
+Copyright (c) 2026 Mughees Ur Rehman. All rights reserved.
+
+The game code in this repository is provided for playing and learning.
+You may not redistribute or sell it without the author's permission.
+
+Third-party assets bundled in index.html remain under their own licenses:
+- CC0 1.0 assets (jet models, HDRI, textures) — see CREDITS.md
+- MIT-licensed code (Three.js, meshoptimizer)
